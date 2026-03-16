@@ -98,6 +98,7 @@ function TaskCard({
           onClick={() => {
             setIsEditMode(true);
             setEditIndex(index);
+            console.log();
           }}
         >
           Edit
